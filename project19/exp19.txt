@@ -1,0 +1,3 @@
+Aim: Write a program to display prime numbers between two intervals using a function.
+
+Concept Used: User-defined functions, for loops and conditional statements.

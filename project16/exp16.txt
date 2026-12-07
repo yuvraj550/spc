@@ -1,0 +1,7 @@
+Aim: Write a program to print the following patterns: a)     * * * * * * * * * * * * * * * * * * * * * 
+b)                *        
+ 	    * *       
+	  * * *   	
+             * * * *  
+   * * * * * * * * * * *       
+Concept Used: Nested for loops, row and column control and printf() function.
